@@ -146,6 +146,46 @@
       "source": "/services/woocommerce-devel",
       "destination": "/services/woocommerce-development",
       "permanent": true
+    },
+    {
+      "source": "/services/web-development",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-development/",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/website-design-services",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/website-design-services/",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/store",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/privacy-policy",
+      "permanent": true
     }
   ],
   "rewrites": [
