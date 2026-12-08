@@ -142,12 +142,9 @@ const AppContent: React.FC = () => {
     getPageMetadata(location.pathname).then(setMetadata);
     window.scrollTo(0, 0);
 
-    // --- Google Analytics SPA Pageview Tracking ---
-    if (typeof window.gtag === 'function') {
-      window.gtag('config', 'G-WZ2SZ03V71', {
-        'page_path': location.pathname,
-      });
-    }
+    // SPA page views are tracked by GA4 Enhanced measurement ("Page changes
+    // based on browser history events"). The one gtag('config') call lives in
+    // index.html; calling config again here double-counted page_view.
   }, [location]);
 
   const navigationValue = {
